@@ -1,5 +1,7 @@
 # 日本の消費者行動・ECマーケティング分析
 
+**[企業送付用PDF（A4・1ページ）](reports/japan-consumer-business-brief.pdf)**
+
 2026年12月2日｜独立研究｜対象：小売・EC・旅行・サービス企業
 
 ## 01 誰を狙うか
