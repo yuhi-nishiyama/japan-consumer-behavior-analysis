@@ -1,8 +1,26 @@
 # 日本の消費者行動・ECマーケティング分析
 
-**[企業送付用PDF（A4・1ページ）](reports/japan-consumer-business-brief.pdf)**
+**[総合EC分析の企業送付用PDF（A4・1ページ）](reports/japan-consumer-business-brief.pdf)**
 
 2026年12月2日｜独立研究｜対象：小売・EC・旅行・サービス企業
+
+## 最新の資料：食品ECを世帯主の6年代で比較
+
+[食品ECの年代別資料（図）](reports/japan-food-ec-by-age-2025.svg) ｜ [集計CSV](data/food_ec_2024_2025_by_age.csv) ｜ [再現コード](analyze_food_ec.py)
+
+- 食料品・飲料・出前の合計は、2025年の月平均で30代 **8,036円**、40代 **7,971円**（差は65円）。
+- 伸びが最も大きかった29歳以下は **7,195円、前年比+18.9%**。増加1,146円のうち、食料品が+998円、飲料が−60円、出前が+209円。端数処理のため内訳と全体に1円の差がある。
+- 食料品だけなら40代が最多（月5,461円）。29歳以下への少量のお試しセットは検証案であり、購入意向や広告効果を示す数字ではない。
+
+出典：総務省統計局「家計消費状況調査」第1-2表（[2024年年平均 Excel](https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000040247255)・[2025年年平均 Excel](https://www.e-stat.go.jp/stat-search/file-download?fileKind=4&statInfId=000040408043)）。二人以上世帯・世帯主年齢・非購入世帯を含む1世帯月平均の名目額。70歳以上は公表表の再掲列を使用。
+
+```bash
+python -m pip install xlrd
+python analyze_food_ec.py
+# Excelを保存済みの場合：python analyze_food_ec.py --source-dir <保存フォルダ>
+```
+
+以下は元の総合EC分析（食品の年代別支出とは別集計）。
 
 ## 01 誰を狙うか
 2025年の二人以上世帯の月平均ネット支出は26,928円（前年比+8.0%）。
@@ -60,3 +78,4 @@
 - [月次更新元](https://www.stat.go.jp/data/joukyou/12.html)
 - [入力データ](data/)、[分析コード](analyze.py)、[計算結果](results/summary.md)。
 - 公表表を転記した固定スナップショット。二人以上世帯の世帯主年齢別・非利用世帯を含む平均、名目額。個人の購入率、広告効果、利益、因果効果を示すものではない。施策は検証仮説。単身世帯は未対象。
+
